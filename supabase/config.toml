@@ -1,0 +1,41 @@
+project_id = "vitalmind"
+
+[api]
+enabled = true
+port = 54321
+
+[db]
+port = 54322
+
+[studio]
+enabled = true
+port = 54323
+
+[auth]
+enabled = true
+site_url = "vitalmind://"
+additional_redirect_urls = ["vitalmind://*"]
+jwt_expiry = 3600
+enable_signup = true
+
+[auth.email]
+enable_confirmations = true
+
+[storage]
+enabled = true
+file_size_limit = "50MiB"
+
+[functions.ai-chat]
+verify_jwt = true
+
+[functions.analyze-labs]
+verify_jwt = true
+
+[functions.detect-patterns]
+verify_jwt = true
+
+[functions.ai-insights]
+verify_jwt = true
+
+[functions.delete-account]
+verify_jwt = true

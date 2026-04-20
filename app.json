@@ -1,0 +1,61 @@
+{
+  "expo": {
+    "name": "VitalMind",
+    "slug": "vitalmind",
+    "scheme": "vitalmind",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#F5F4F0"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.vitalmind.app",
+      "infoPlist": {
+        "NSCameraUsageDescription": "VitalMind нужна камера для сканирования медицинских документов.",
+        "NSPhotoLibraryUsageDescription": "VitalMind нужен доступ к галерее для загрузки анализов.",
+        "NSCalendarsUsageDescription": "VitalMind использует календарь для анализа паттернов стресса.",
+        "NSHealthShareUsageDescription": "VitalMind читает данные о ЧСС, ВСР и сне для анализа.",
+        "NSHealthUpdateUsageDescription": "VitalMind сохраняет введённые показатели здоровья."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#534AB7"
+      },
+      "package": "com.vitalmind.app",
+      "permissions": [
+        "CAMERA",
+        "READ_EXTERNAL_STORAGE",
+        "READ_CALENDAR",
+        "POST_NOTIFICATIONS",
+        "ACTIVITY_RECOGNITION"
+      ]
+    },
+    "plugins": [
+      "expo-router",
+      "expo-secure-store",
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/notification-icon.png",
+          "color": "#534AB7"
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "extra": {
+      "eas": {
+        "projectId": "REPLACE_WITH_EAS_PROJECT_ID"
+      }
+    }
+  }
+}
