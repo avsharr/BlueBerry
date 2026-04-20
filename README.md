@@ -1,4 +1,4 @@
-# VitalMind
+# BlueBerry
 
 Personal AI assistant for mental and physical well-being.
 A native iOS and Android app built with React Native + Expo, using Supabase
